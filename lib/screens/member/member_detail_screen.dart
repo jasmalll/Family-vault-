@@ -3,7 +3,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../../models/family_member.dart';
 import '../../providers/documents_provider.dart';
 import '../../providers/members_provider.dart';
-import '../widgets/add_document_sheet.dart';
+import '../../widgets/add_document_sheet.dart';
 import 'document_viewer_screen.dart';
 
 class MemberDetailScreen extends ConsumerWidget {
