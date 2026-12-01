@@ -4,7 +4,7 @@ class AppConstants {
   static const String vaultFilesFolder = 'vault_files';
 
   // Secure Storage Keys
-  static const String keyUserEmail = 'vault_user_email';
-  static const String keyAccountPassword = 'vault_account_password';
-  static const String keySecondaryPin = 'vault_secondary_pin';
+  static const String keyUserEmail = 'jasmalroshan744@gmail.com';
+  static const String keyAccountPassword = 'jasmal@9846';
+  static const String keySecondaryPin = '984684';
 }
