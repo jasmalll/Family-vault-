@@ -5,8 +5,9 @@ import '../../providers/auth_provider.dart';
 import '../../providers/members_provider.dart';
 import '../../services/backup_service.dart';
 import '../member/member_detail_screen.dart';
-import '../widgets/add_section_sheet.dart';
-import '../widgets/member_card.dart';
+import '../../widgets/add_section_sheet.dart';
+import '../../widgets/member_card.dart';
+
 
 class HomeScreen extends ConsumerWidget {
   const HomeScreen({super.key});
